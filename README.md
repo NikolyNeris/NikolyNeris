@@ -1,14 +1,14 @@
 # Olá! Eu sou a Nikoly 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas (UNIP)
+Estudante de Análise e Desenvolvimento de Sistemas (UNIP)💻📊⚙️
 
-Atualmente estudando: 
+Atualmente estudando📚: 
 - Python
 - Git e GitHub
 - Segurança da Informação
 - Lógica de Programação
 
-Meu objetivo é conquistar meu primeiro estágio na área de tecnologia
+Meu objetivo é conquistar meu primeiro estágio na área de tecnologia 🧘‍♀️✨
 
 ## Tecnologias
 - Python
@@ -17,7 +17,8 @@ Meu objetivo é conquistar meu primeiro estágio na área de tecnologia
 - VS Code
 
 ## Atualmente
-Cursando o segundo semestre de ADS
+Cursando o segundo semestre de ADS 👩‍💻
+
 Sempre aprendendo algo novo ;)
 
 ## Contato 
